@@ -1,0 +1,83 @@
+# ---- Secrets / env ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- Node ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.npm
+.yarn/
+.pnp.*
+.node_repl_history
+*.tgz
+
+# ---- Build / cache ----
+dist/
+build/
+out/
+coverage/
+.nyc_output/
+.cache/
+.parcel-cache/
+.tsbuildinfo
+*.tsbuildinfo
+
+# ---- Test / logs ----
+logs/
+*.log
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ---- Editors / IDEs ----
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ---- OS ----
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ---- Claude / AI assistants ----
+.claude/
+.claude-*
+CLAUDE.md
+claude.md
+.anthropic/
+.cursor/
+.cursorrules
+.aider*
+.continue/
+.windsurf/
+.copilot/
+.github/copilot-*
+memory/
+.mcp.json
+
+# ---- Local scratch ----
+tmp/
+temp/
+scratch/
+.scratch/
+
+manuscript.md
